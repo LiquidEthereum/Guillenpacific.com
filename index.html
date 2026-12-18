@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guillen Pacific | PDF accessibility for governments</title>
+<meta name="description" content="Guillen Pacific fixes government PDFs so screen readers can use them. Checked with PAC for PDF/UA and WCAG. Free sample file. California small business.">
+<style>
+:root{--ink:#1b2430;--muted:#46525f;--brand:#0f3d5e;--accent:#0b6e4f;--bg:#f6f8fa;--line:#d5dbe1}
+*{box-sizing:border-box}
+html{font-size:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:var(--brand);text-underline-offset:2px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem;z-index:10}
+.skip:focus{left:1rem}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header{background:var(--brand);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;padding-top:1rem;padding-bottom:1rem}
+header a{color:#fff}
+.logo{font-weight:700;font-size:1.25rem;text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.25rem;flex-wrap:wrap}
+.hero{background:var(--bg);border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:3rem;padding-bottom:3rem}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.6rem;margin:0 0 1rem}
+h3{font-size:1.15rem;margin:0 0 .4rem}
+.lead{font-size:1.15rem;color:var(--muted);max-width:44rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:.75rem 1.25rem;border-radius:.4rem;font-weight:600;text-decoration:none;margin-top:.5rem}
+.btn:hover{background:#08573e;color:#fff}
+section{padding:3rem 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem}
+.card{border:1px solid var(--line);border-radius:.5rem;padding:1.25rem;background:#fff}
+table{border-collapse:collapse;width:100%;max-width:40rem}
+caption{text-align:left;font-weight:600;margin-bottom:.5rem}
+th,td{border:1px solid var(--line);padding:.6rem .8rem;text-align:left}
+thead th{background:var(--bg)}
+.note{color:var(--muted);font-size:.95rem}
+ul.checks{padding-left:1.25rem}
+footer{padding:2rem 0;color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#main">Guillen Pacific</a>
+  <nav aria-label="Main">
+   <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#sample">Sample</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+ <div class="hero">
+  <div class="wrap">
+   <p><strong>PDF accessibility and document services</strong></p>
+   <h1>Government PDFs that everyone can read</h1>
+   <p class="lead">We fix PDFs so people who use screen readers can read them. Every file is checked against the PDF/UA standard and WCAG 2.1 AA before it comes back to you.</p>
+   <a class="btn" href="#contact">Get one PDF fixed free</a>
+  </div>
+ </div>
+
+ <section id="why" aria-labelledby="why-h">
+  <div class="wrap">
+   <h2 id="why-h">Why now</h2>
+   <p>The ADA Title II rule requires state and local governments to make web content, including posted PDFs, meet WCAG 2.1 AA. The deadline is April 26, 2027 for governments serving 50,000 or more people, and April 26, 2028 for smaller governments and special districts.</p>
+  </div>
+ </section>
+
+ <section id="services" aria-labelledby="services-h">
+  <div class="wrap">
+   <h2 id="services-h">Services</h2>
+   <div class="grid">
+    <div class="card">
+     <h3>PDF remediation</h3>
+     <p>Tags, reading order, headings, alt text, table headers, form labels, bookmarks, document language and title.</p>
+    </div>
+    <div class="card">
+     <h3>Document check</h3>
+     <p>A fixed-price review of the PDFs on your website, with a list of what fails and what to fix first.</p>
+    </div>
+    <div class="card">
+     <h3>English and Spanish</h3>
+     <p>Spanish versions of notices and forms, delivered as accessible PDFs.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="sample" aria-labelledby="sample-h">
+  <div class="wrap">
+   <h2 id="sample-h">Before and after</h2>
+   <p>A two-page public hearing notice from a fictional city, before and after our work.</p>
+   <div class="grid">
+    <div class="card">
+     <h3>Before</h3>
+     <ul>
+      <li>No tags, so screen readers guess the order</li>
+      <li>Contact box read first instead of last</li>
+      <li>Rate table read as loose numbers</li>
+      <li>Chart with no description</li>
+      <li>Deadline in faint gray text</li>
+     </ul>
+     <p><a href="samples/sample-before.pdf">Download the before file (PDF, 93 KB)</a></p>
+    </div>
+    <div class="card">
+     <h3>After</h3>
+     <ul class="checks">
+      <li>Passes PAC 2026: PDF/UA, WCAG, Quality</li>
+      <li>Correct reading order and headings</li>
+      <li>Table headers tied to each price</li>
+      <li>Chart described in full</li>
+      <li>Spanish line marked as Spanish</li>
+     </ul>
+     <p><a href="samples/sample-after.pdf">Download the after file (PDF, 76 KB)</a></p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="pricing" aria-labelledby="pricing-h">
+  <div class="wrap">
+   <h2 id="pricing-h">Pricing</h2>
+   <table>
+    <caption>Price per page</caption>
+    <thead><tr><th scope="col">Page type</th><th scope="col">Price</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Simple text</th><td>$4</td></tr>
+     <tr><th scope="row">Tables or multiple columns</th><td>$7</td></tr>
+     <tr><th scope="row">Scans or complex layouts</th><td>$12</td></tr>
+     <tr><th scope="row">Fillable forms</th><td>Quoted per form</td></tr>
+    </tbody>
+   </table>
+   <p class="note">$150 minimum order. Your first file, up to 10 pages, is free.</p>
+  </div>
+ </section>
+
+ <section id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+   <h2 id="contact-h">Contact</h2>
+   <p>Send a link to a PDF you would like fixed, and we will return it within 3 business days.</p>
+   <p>Armando Guillen<br>
+   Email: <a href="mailto:armando@guillenpacific.com">armando@guillenpacific.com</a><br>
+   Phone: <a href="tel:+16617186108">(661) 718-6108</a></p>
+   <p lang="es">Se habla español.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>Guillen Pacific, California. Small business serving governments nationwide.</p>
+ </div>
+</footer>
+</body>
+</html>
